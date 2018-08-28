@@ -15,3 +15,5 @@ Welcome to the cloud-generators-net wiki!
 
 ## Forums
 * [Kentico Cloud Community Forums](https://forums.kenticocloud.com/)
+
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/cloud-generators-net/wiki/Home?pixel)

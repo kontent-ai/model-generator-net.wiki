@@ -1,5 +1,10 @@
 Welcome to the cloud-generators-net wiki!
 
+## Table of Contents
+
+* [**Release & version management**](Release-&-version-management)
+
+
 ***
 
 ## Blog

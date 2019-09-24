@@ -1,24 +1,21 @@
-Welcome to the cloud-generators-net wiki!
+Welcome to the kontent-generators-net wiki!
 
 ## Table of Contents
 
 * [**Release & version management**](Release-&-version-management)
 
-
 ***
 
 ## Blog
-* [Kentico Cloud blog](https://kenticocloud.com/blog)
-* [5 Reasons to Use the Kentico Cloud Boilerplate Project](https://devnet.kentico.com/articles/5-reasons-to-use-the-kentico-cloud-boilerplate-project)
+* [Kentico Kontent blog](https://kontent.ai/blog)
+* [5 Reasons to Use the Kentico Kontent Boilerplate Project](https://devnet.kentico.com/articles/5-reasons-to-use-the-kentico-cloud-boilerplate-project)
 
 ## Documentation
-* [Developer Hub](https://developer.kenticocloud.com/docs)
-* [API Reference](https://developer.kenticocloud.com/v1/reference)
+* [Developer Hub](https://docs.kontent.ai)
+* [API Reference](https://developer.kenticocloud.com/reference)
 
 ## Product roadmap
-* [Kentico Cloud Roadmap](https://kenticocloud.com/roadmap)
+* [Kentico Kontent Roadmap](https://kontent.ai/roadmap)
 
-## Forums
-* [Kentico Cloud Community Forums](https://forums.kenticocloud.com/)
 
-![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/cloud-generators-net/wiki/Home?pixel)
+![Analytics](https://kentico-ga-beacon.azurewebsites.net/api/UA-69014260-4/Kentico/kontent-generators-net/wiki/Home?pixel)

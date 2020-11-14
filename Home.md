@@ -3,6 +3,7 @@ Welcome to the kontent-generators-net wiki!
 ## Table of Contents
 
 * [**Release & version management**](Release-&-version-management)
+* [**Building and running the generator for your target platform**](Building-and-running-the-generator-for-your-target-platform)
 
 ***
 
